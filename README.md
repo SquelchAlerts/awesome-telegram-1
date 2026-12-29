@@ -214,6 +214,7 @@
   - __[SplitTabsBot](https://t.me/SplitTabsBot)__ : _Splits group bills and tracks who owes what. Free tier, one-time 150 Stars Pro upgrade, Mini App included._
   - __[HabitStreakProBot](https://t.me/HabitStreakProBot)__ : _Tracks daily habit check-ins and streaks. Free tier, one-time 150 Stars Pro upgrade, Mini App included._
   - __[n8n-json-feed-to-telegram](https://github.com/DeusAcc/n8n-json-feed-to-telegram)__ - Free n8n workflow that polls a JSON endpoint and alerts on Telegram only for new entries passing a filter, no external database.
+- __[Main SMM](https://t.me/MainSMMBot?start=src_github)__ : _SMM panel bot inside Telegram to order Telegram subscribers/members and other social services. Telegram subscribers $2.50/$3.10/$11 per 1,000 by quality tier, USDT (BEP20/TRC20) only, $1 minimum._
 
   ## OpenSource
   
